@@ -1,0 +1,6 @@
+# dependencies
+/client/.env
+/server/.env
+/server/node_modules
+/admin/writable
+/client/node_modules
